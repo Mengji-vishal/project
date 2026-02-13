@@ -1,0 +1,127 @@
+[
+  {
+    "text": "Narendra Modi owns Tesla",
+    "label": "fake",
+    "category": "business"
+  },
+  {
+    "text": "Narendra Modi is the owner of Tesla",
+    "label": "fake",
+    "category": "business"
+  },
+  {
+    "text": "Elon Musk buys India",
+    "label": "fake",
+    "category": "politics"
+  },
+  {
+    "text": "UNESCO declares Indian National Anthem best in the world",
+    "label": "fake",
+    "category": "viral"
+  },
+  {
+    "text": "RBI banning all 2000 rupee notes immediately",
+    "label": "fake",
+    "category": "finance"
+  },
+  {
+    "text": "Free iPhone 15 giveaway click link",
+    "label": "fake",
+    "category": "scam"
+  },
+  {
+    "text": "Earth is flat and NASA is lying",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "COVID-19 vaccines contain microchips",
+    "label": "fake",
+    "category": "health"
+  },
+  {
+    "text": "Drinking bleach cures coronavirus",
+    "label": "fake",
+    "category": "health"
+  },
+  {
+    "text": "Aliens built the pyramids confirmed by government",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "WhatsApp is shutting down at 11pm today",
+    "label": "fake",
+    "category": "viral"
+  },
+  {
+    "text": "Send this message to 10 people to activate new WhatsApp Gold",
+    "label": "fake",
+    "category": "scam"
+  },
+  {
+    "text": "Government giving free laptops to all students apply now",
+    "label": "fake",
+    "category": "scam"
+  },
+  {
+    "text": "5G towers cause birds to die instantly",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "Lemon and baking soda cures cancer",
+    "label": "fake",
+    "category": "health"
+  },
+  {
+    "text": "Bill Gates actually invented the coronavirus",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "Kurkure contains plastic",
+    "label": "fake",
+    "category": "viral"
+  },
+  {
+    "text": "Frooti contains HIV blood",
+    "label": "fake",
+    "category": "viral"
+  },
+  {
+    "text": "Mark Zuckerberg is actually a robot",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "Titanic was sunk by a time traveler",
+    "label": "fake",
+    "category": "conspiracy"
+  },
+  {
+    "text": "Click here to claim your lottery prize of 1 million dollars",
+    "label": "fake",
+    "category": "scam"
+  },
+  {
+    "text": "Your bank account has been suspended verify details immediately",
+    "label": "fake",
+    "category": "phishing"
+  },
+  {
+    "text": "Amazon is giving away free gifts for its anniversary",
+    "label": "fake",
+    "category": "scam"
+  },
+  {
+    "text": "Haldiram packets contain animal fat",
+    "label": "fake",
+    "category": "viral"
+  },
+  {
+    "text": "New Rs 2000 note has a GPS chip",
+    "label": "fake",
+    "category": "viral"
+  }
+]
